@@ -1,6 +1,5 @@
 public class Percobaan1 {
 
-    // Fungsi faktorial secara rekursif
     static int faktorialRekursif(int n) {
         if (n == 0) {                                
             return (1);
